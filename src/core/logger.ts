@@ -1,7 +1,7 @@
 import { mkdirSync } from "fs";
 import path from "path";
 import winston from "winston";
-import { APLICATION_DEPLOY_LEVEL } from "./env";
+import { APLICATION_DEPLOY_LEVEL } from "./env/index.ts";
 
 const LOG_ROOT = path.resolve(process.cwd(), "logs");
 const ERROR_LOG_DIR = path.join(LOG_ROOT, "errors");

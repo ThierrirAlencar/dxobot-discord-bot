@@ -21,3 +21,4 @@ node_modules
 .ignore
 .discard
 .tests
+/src/generated/prisma

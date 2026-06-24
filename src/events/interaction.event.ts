@@ -1,7 +1,8 @@
 
 import { Client, DiscordAPIError, Events } from 'discord.js';
-import { defineCommands } from '../core/handleCommands';
+import { defineCommands } from '../core/handleCommands.ts';
 
+//Event to check if slash type interactions were provided; 
 export const clientCheckInteractionEvent = async (_client:Client)=> {
     _client.on(Events.InteractionCreate, async interaction=>{
         if(!interaction.isChatInputCommand()){return;}

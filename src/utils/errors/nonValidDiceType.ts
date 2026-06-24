@@ -1,5 +1,3 @@
-import { extend } from "zod/mini";
-
 
 export class NonValidDiceError extends Error{
     constructor(dice_text:string){

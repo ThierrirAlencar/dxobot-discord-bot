@@ -1,9 +1,10 @@
-import { client } from "../server";
+import { logger, Logger } from "../core/logger.ts";
+import { client } from "../server.ts";
 import { Client, Events, GatewayIntentBits } from 'discord.js';
 
-
+/// Event to check if the client is ready to run
 export const clientOnlineEvent = async(_client:Client)=>{ 
     _client.on(Events.ClientReady, readyClient => {
-      console.log(`Logged in as ${readyClient.user.tag}!`);
+      logger.log(`Logged in as ${readyClient.user.tag}!`);
     });
 }

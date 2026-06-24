@@ -1,7 +1,7 @@
 import { CacheType, ChatInputCommandInteraction, Interaction } from "discord.js";
-import { command as CommandType } from "../utils/types/command.type";
+import { command as CommandType } from "../utils/types/command.type.ts";
 import { execSync } from "child_process";
-import { Ping } from "../utils/functions/pingNet";
+import { Ping } from "../utils/functions/pingNet.ts";
 
 
 export const command:CommandType = {
