@@ -1,4 +1,4 @@
-import { dice_service } from "../src/services/dice.service";
+import { dice_service } from "../src/services/dice.service.ts";
 
 
 

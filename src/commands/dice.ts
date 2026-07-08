@@ -1,6 +1,6 @@
 import { ChatInputCommandInteraction } from "discord.js";
-import { command as CommandType } from "../utils/types/command.type";
-import { dice_service } from "../services/dice.service";
+import { command as CommandType } from "../utils/types/command.type.ts";
+import { dice_service } from "../services/dice.service.ts";
 
 export const command:CommandType = {
     name:"dice",
@@ -13,7 +13,7 @@ export const command:CommandType = {
         try{
             const service = new dice_service()
 
-            const _dice_result = service.handleMethod(dice)
+            const _dice_result = await service.handleMethod(dice)
 
             const resume_string = `
                 Dice Result ${_dice_result.dice_total_value} -> Roll Resume ${_dice_result.dice_rolL_resume.forEach(e=>{return `${e.dice_roll} -> ${e.operation} = ${e.result}`})}`
