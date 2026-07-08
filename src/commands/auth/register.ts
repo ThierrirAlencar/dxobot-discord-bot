@@ -5,8 +5,9 @@ import { SlashCommandError } from "../../utils/errors/slashCommandError.ts";
 import { string } from "zod";
 import { UserShouldNotBeABOt } from "../../utils/errors/userShouldNotBeABot.ts";
 import { UserAlreadyExists } from "../../utils/errors/userAlreadyExists.ts";
+import { prismaUserRepository } from "../../repositories/prismaRepository/prisma_user_repository.ts";
 
-const service = new authService();
+const service = new authService(new prismaUserRepository());
 
 export const command:CommandType = {
     name:"register",

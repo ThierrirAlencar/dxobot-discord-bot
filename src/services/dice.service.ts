@@ -1,8 +1,7 @@
-import { string } from "zod";
-import { NonValidDiceError } from "../utils/errors/nonValidDiceType";
-import { diceTypesEnum } from "../utils/types/enums/diceTypes";
-import { baseService } from "./base.service";
-import { dice_number_equation_interface, dice_number_final_calculation, dice_operation_interface } from "../utils/types/interfaces/diceInterfaces";
+import { NonValidDiceError } from "../utils/errors/nonValidDiceType.ts";
+import { diceTypesEnum } from "../utils/types/enums/diceTypes.ts";
+import { baseService } from "./base.service.ts";
+import { dice_number_equation_interface, dice_number_final_calculation, dice_operation_interface } from "../utils/types/interfaces/diceInterfaces.ts";
 
 
 interface cauculus_handle_interface{
