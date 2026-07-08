@@ -3,6 +3,7 @@
 import "dotenv/config";
 import { defineConfig } from "prisma/config";
 import process from "node:process";
+import { DATABASE_URL } from "./src/core/env/index.ts";
 
 export default defineConfig({
   schema: "prisma/schema.prisma",
@@ -10,6 +11,6 @@ export default defineConfig({
     path: "prisma/migrations",
   },
   datasource: {
-    url: process.env["DATABASE_URL"] as string, //Used "as string" so it never seen as undefined (fix it later with .env processing)
+    url: DATABASE_URL
   },
 });
